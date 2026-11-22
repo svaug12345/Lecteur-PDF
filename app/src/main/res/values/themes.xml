@@ -1,0 +1,7 @@
+<resources>
+    <!-- DayNight : suit automatiquement le thème clair/sombre du téléphone -->
+    <style name="Theme.LecteurPDF" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sv_primary</item>
+        <item name="colorSecondary">@color/sv_primary</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Feuille avec coin replié -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M40,30h20l12,12v34a2,2 0 0,1 -2,2h-30a2,2 0 0,1 -2,-2v-44a2,2 0 0,1 2,-2z" />
+    <path android:fillColor="#B9E3E6" android:pathData="M60,30v10a2,2 0 0,0 2,2h10z" />
+    <!-- Lignes de texte -->
+    <path android:fillColor="#0E7C86" android:pathData="M44,52h24v3h-24z" />
+    <path android:fillColor="#0E7C86" android:pathData="M44,59h24v3h-24z" />
+    <path android:fillColor="#0E7C86" android:pathData="M44,66h16v3h-16z" />
+</vector>

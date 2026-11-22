@@ -1,0 +1,7 @@
+<resources>
+    <!-- Couleurs de la marque SV (turquoise / bleu-vert) -->
+    <color name="sv_primary">#0E7C86</color>
+    <color name="sv_primary_dark">#0A5C63</color>
+    <color name="reader_bg">#E6E8EA</color>
+    <color name="indicator_bg">#B3000000</color>
+</resources>

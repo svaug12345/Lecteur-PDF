@@ -1,0 +1,6 @@
+<resources>
+    <color name="sv_primary">#4FC3C9</color>
+    <color name="sv_primary_dark">#0A5C63</color>
+    <color name="reader_bg">#1A1C1E</color>
+    <color name="indicator_bg">#B3000000</color>
+</resources>

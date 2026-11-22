@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/reader_bg">
+
+    <!-- La liste des pages, avec zoom au pincement -->
+    <com.svaug.lecteurpdf.ZoomRecyclerView
+        android:id="@+id/recycler"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:clipToPadding="false" />
+
+    <ProgressBar android:id="@+id/progress"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" />
+
+    <!-- Barre du haut (se cache d'un tap sur la page) -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="?attr/colorSurface" android:elevation="4dp" />
+
+    <!-- Numéro de page "3 / 12" : un tap pour sauter à une page -->
+    <TextView android:id="@+id/pageIndicator"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="24dp"
+        android:background="@drawable/indicator_bg"
+        android:paddingHorizontal="16dp" android:paddingVertical="8dp"
+        android:textColor="#FFFFFF" android:visibility="gone" />
+</FrameLayout>

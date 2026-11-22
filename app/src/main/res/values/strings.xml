@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lecteur PDF</string>
+    <string name="open_pdf">Ouvrir un PDF</string>
+    <string name="recents">Récemment ouverts</string>
+    <string name="no_recents">Aucun fichier pour l\'instant.</string>
+    <string name="make_default">Réglages des applis par défaut</string>
+    <string name="default_hint">Pour en faire ton lecteur par défaut : ouvre un PDF depuis l\'appli Fichiers, choisis « Lecteur PDF » puis « Toujours ». Si une autre appli s\'ouvre directement, efface ses préférences par défaut dans ses infos d\'appli.</string>
+    <string name="goto_page">Aller à la page…</string>
+    <string name="night_mode">Mode nuit</string>
+    <string name="share">Partager</string>
+</resources>
